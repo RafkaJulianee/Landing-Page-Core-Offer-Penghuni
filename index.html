@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KosinAja | Layanan Pencarian Kos, Kontrak Digital &amp; Dashboard Penghuni Gratis</title>
+  <meta
+    name="description"
+    content="Cari kos dengan info kamar transparan, ajukan sewa online, simpan kontrak digital, bayar sewa, dan laporkan keluhan dalam satu dashboard. 100% gratis untuk penghuni kos."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke isi halaman</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="KosinAja untuk Penghuni, kembali ke atas">
+        <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#1F4D3A" />
+          <path d="M7 15.5L16 8L25 15.5" stroke="#F5F7F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M10.5 14V23H21.5V14" stroke="#F5F7F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="14" y="17.5" width="4" height="5.5" fill="#F5F7F4" />
+        </svg>
+        <span class="brand-wordmark">KosinAja</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a href="#cari-kos">Detail Kamar</a>
+        <a href="#cara-sewa">Cara Ajukan Sewa</a>
+        <a href="#dashboard">Dashboard Penghuni</a>
+        <a href="#mulai">Akses Gratis</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20calon%20penghuni%20dan%20ingin%20tanya%20tentang%20pencarian%20kos%20di%20KosinAja."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Hubungi via WhatsApp
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span>Menu</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#cari-kos">Transparansi Detail Kamar</a>
+        <a href="#cara-sewa">4 Langkah Pengajuan Sewa</a>
+        <a href="#dashboard">Fitur Dashboard Penghuni</a>
+        <a href="#mulai">Gratis 100% untuk Penghuni</a>
+        <a
+          href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20calon%20penghuni%20dan%20ingin%20tanya%20tentang%20pencarian%20kos%20di%20KosinAja."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-full"
+        >
+          Hubungi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="section-kicker">Layanan Terpadu untuk Calon Penghuni &amp; Anak Kos</p>
+          <h1>Cari Kos, Simpan Kontrak Digital, dan Kelola Sewa Lebih Aman, 100% Gratis</h1>
+          <p class="hero-lead">
+            Seluruh fitur website dari pencarian kamar, pengajuan sewa online, unduh kontrak digital, unggah bukti bayar, hingga laporan keluhan bisa Anda pakai tanpa biaya tambahan. Anda cukup membayar sewa kamar ke pemilik kos.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20tanya%20cara%20mencari%20kos%20dan%20mengajukan%20sewa%20di%20KosinAja."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Tanya &amp; Cari Kos via WhatsApp
+            </a>
+            <a href="#cara-sewa" class="btn btn-secondary btn-lg">
+              Lihat Alur Pengajuan
+            </a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="fact-item">
+              <dt>Biaya Platform</dt>
+              <dd>100% gratis bagi penghuni (ditanggung pemilik kos)</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Pembuatan Akun</dt>
+              <dd>Otomatis dibuat saat Anda mengirim pengajuan sewa</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Dokumentasi</dt>
+              <dd>Kontrak digital, bukti bayar, dan keluhan tercatat rapi</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="tenant-card" aria-label="Ringkasan kemudahan untuk penghuni kos">
+          <div class="tenant-card-head">
+            <span class="tenant-tag">Ruang Pribadi Penghuni</span>
+            <span class="tenant-free">Bebas Biaya</span>
+          </div>
+          <ol class="tenant-pillars">
+            <li>
+              <span class="pillar-num">01</span>
+              <div>
+                <strong>Katalog Kos Terbuka</strong>
+                <span>Cek foto asli, fasilitas, aturan, dan kamar tersedia sebelum survei.</span>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">02</span>
+              <div>
+                <strong>Pengajuan &amp; Akun Otomatis</strong>
+                <span>Ajukan sewa dari ponsel tanpa formulir kertas yang rumit.</span>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">03</span>
+              <div>
+                <strong>Kontrak Sewa Digital</strong>
+                <span>Unduh dokumen perjanjian resmi kapan pun dibutuhkan.</span>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">04</span>
+              <div>
+                <strong>Tagihan, Keluhan, &amp; Notifikasi</strong>
+                <span>Pantau jatuh tempo, lapor kerusakan pakai foto, dan terima update status.</span>
+              </div>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Room Transparency -->
+    <section class="section-transparency" id="cari-kos">
+      <div class="container transparency-layout">
+        <div class="transparency-intro">
+          <p class="section-kicker">Pencarian Kos Tanpa Menebak-nebak</p>
+          <h2>Semua detail penting kamar terbuka sejak halaman pertama</h2>
+          <p>
+            Jelajahi katalog kos yang tersedia sesuai kebutuhan Anda. Setiap tempat kos memiliki halaman detail lengkap agar tidak ada aturan atau biaya tersembunyi setelah pindah.
+          </p>
+        </div>
+
+        <div class="transparency-list">
+          <article class="info-row">
+            <span class="row-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Informasi Lokasi &amp; Deskripsi</h3>
+              <p>Alamat lengkap tempat kos, petunjuk lingkungan sekitar, serta gambaran umum fasilitas hunian.</p>
+            </div>
+          </article>
+
+          <article class="info-row">
+            <span class="row-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Galeri Foto Asli</h3>
+              <p>Foto kondisi nyata kamar, kamar mandi, dan area bersama supaya gambaran hunian sesuai kenyataan.</p>
+            </div>
+          </article>
+
+          <article class="info-row">
+            <span class="row-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Fasilitas &amp; Tata Tertib</h3>
+              <p>Daftar fasilitas kamar (tempat tidur, meja, AC, internet), fasilitas umum, serta peraturan resmi kos yang berlaku.</p>
+            </div>
+          </article>
+
+          <article class="info-row">
+            <span class="row-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Ketersediaan &amp; Harga Resmi</h3>
+              <p>Nama tipe kamar, harga sewa resmi per periode, kapasitas penghuni, dan status ketersediaan yang diperbarui langsung.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 4-Step Rental Application -->
+    <section class="section-steps" id="cara-sewa">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="section-kicker">Pengajuan Sewa Mandiri dari Mana Saja</p>
+            <h2>Empat langkah singkat dari pilih kamar sampai akun aktif</h2>
+          </div>
+          <p class="section-head-note">
+            Begitu menemukan kamar yang cocok, Anda bisa langsung mengajukan penyewaan lewat tombol pengajuan di website tanpa perlu mengurus berkas kertas.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-label">Langkah 01</span>
+            <h3>Isi Data Diri</h3>
+            <p>Lengkapi formulir digital dengan informasi identitas dasar untuk keperluan registrasi penyewa.</p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-label">Langkah 02</span>
+            <h3>Akun Dibuat Otomatis</h3>
+            <p>Saat formulir pengajuan dikirim, sistem otomatis membuatkan akun pengguna baru untuk Anda.</p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-label">Langkah 03</span>
+            <h3>Pilih Tanggal Masuk</h3>
+            <p>Tentukan rencana tanggal mulai menghuni kamar sesuai jadwal ketersediaan yang tertera.</p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-label">Langkah 04</span>
+            <h3>Konfirmasi Pengelola</h3>
+            <p>Setelah pengelola menyetujui permohonan, Anda menerima pemberitahuan resmi dan akun siap dipakai login.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Interactive Dashboard Tabs -->
+    <section class="section-dashboard" id="dashboard">
+      <div class="container">
+        <div class="dashboard-header">
+          <p class="section-kicker">Dashboard Pribadi Selama Masa Tinggal</p>
+          <h2>Satu halaman untuk kontrak, tagihan, keluhan, dan notifikasi</h2>
+        </div>
+
+        <div class="dash-tabs" role="tablist" aria-label="Fitur dashboard penghuni">
+          <button
+            type="button"
+            class="dash-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-kontrak"
+            id="tab-btn-kontrak"
+          >
+            Hunian &amp; Kontrak Digital
+          </button>
+          <button
+            type="button"
+            class="dash-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-tagihan"
+            id="tab-btn-tagihan"
+          >
+            Tagihan &amp; Bukti Bayar
+          </button>
+          <button
+            type="button"
+            class="dash-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-keluhan"
+            id="tab-btn-keluhan"
+          >
+            Keluhan Kerusakan
+          </button>
+          <button
+            type="button"
+            class="dash-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-notifikasi"
+            id="tab-btn-notifikasi"
+          >
+            Pusat Notifikasi
+          </button>
+        </div>
+
+        <div class="dash-panel" id="panel-kontrak" role="tabpanel" aria-labelledby="tab-btn-kontrak">
+          <div class="dash-panel-grid">
+            <div>
+              <h3>Informasi kamar aktif dan salinan kontrak selalu siap dibuka</h3>
+              <p>
+                Lihat rincian kamar yang sedang Anda tempati, daftar fasilitas yang Anda dapatkan, serta status keanggotaan kos langsung di dashboard pribadi.
+              </p>
+              <p>
+                Dokumen kontrak sewa digital memuat tanggal mulai, tanggal berakhir, hak dan kewajiban, serta total harga sewa yang disepakati, dan dapat diunduh kapan saja untuk kepastian hukum.
+              </p>
+            </div>
+            <ul class="dash-points">
+              <li>Ringkasan kamar aktif, fasilitas, dan status keanggotaan kos</li>
+              <li>Kontrak sewa digital resmi tersimpan aman dan siap diunduh</li>
+              <li>Seluruh kesepakatan tertulis jelas tanpa rawan salah paham</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="dash-panel" id="panel-tagihan" role="tabpanel" aria-labelledby="tab-btn-tagihan" hidden>
+          <div class="dash-panel-grid">
+            <div>
+              <h3>Pantau jadwal jatuh tempo dan simpan riwayat bayar otomatis</h3>
+              <p>
+                Lihat daftar tagihan bulanan beserta tanggal jatuh tempo yang jelas. Pilih metode pembayaran yang tersedia lalu unggah bukti transfer langsung dari dashboard.
+              </p>
+              <p>
+                Riwayat pembayaran sebelumnya yang sudah diverifikasi pengelola tersimpan rapi sehingga tidak ada lagi bukti transfer yang hilang di obrolan.
+              </p>
+            </div>
+            <ul class="dash-points">
+              <li>Daftar tagihan bulanan lengkap dengan tanggal jatuh tempo</li>
+              <li>Unggah bukti pembayaran langsung tanpa harus mencari ulang chat</li>
+              <li>Arsip riwayat pembayaran yang sudah diverifikasi pengelola</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="dash-panel" id="panel-keluhan" role="tabpanel" aria-labelledby="tab-btn-keluhan" hidden>
+          <div class="dash-panel-grid">
+            <div>
+              <h3>Laporkan kerusakan fasilitas lengkap dengan foto bukti</h3>
+              <p>
+                Saat ada kendala di kamar atau area kos, kirim laporan keluhan berisi judul masalah, penjelasan singkat, dan lampiran foto kondisi fisik barang agar pengelola bisa langsung bertindak.
+              </p>
+              <p>
+                Anda dapat memantau status penanganan dan tanggapan perbaikan langsung dari dashboard.
+              </p>
+            </div>
+            <ul class="dash-points">
+              <li>Formulir keluhan terstruktur dengan lampiran foto kerusakan</li>
+              <li>Mempercepat pengelola memahami kondisi sebelum perbaikan</li>
+              <li>Status pengerjaan dapat dipantau langsung sampai selesai</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="dash-panel" id="panel-notifikasi" role="tabpanel" aria-labelledby="tab-btn-notifikasi" hidden>
+          <div class="dash-panel-grid">
+            <div>
+              <h3>Kabar penting langsung masuk tanpa takut terlewat</h3>
+              <p>
+                Pusat notifikasi menyampaikan pesan otomatis untuk setiap tahap penting selama Anda tinggal di kos, sehingga komunikasi dengan pengelola berjalan jelas.
+              </p>
+            </div>
+            <ul class="dash-points">
+              <li>Konfirmasi hasil persetujuan pengajuan sewa kamar</li>
+              <li>Pemberitahuan penerbitan tagihan baru dan status verifikasi bayar</li>
+              <li>Tanggapan resmi dari pengelola atas keluhan yang Anda ajukan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 100% Free Guarantee & WhatsApp CTA -->
+    <section class="section-free-cta" id="mulai">
+      <div class="container">
+        <div class="free-cta-card">
+          <div class="free-cta-copy">
+            <p class="section-kicker section-kicker-light">100% Gratis bagi Penghuni Kos</p>
+            <h2>Tinggal lebih tenang karena seluruh proses tercatat rapi di satu tempat</h2>
+            <p>
+              Tidak ada biaya langganan platform untuk penghuni karena sepenuhnya ditanggung pemilik kos. Punya pertanyaan atau butuh bantuan mencari kamar? Hubungi kami lewat WhatsApp.
+            </p>
+          </div>
+          <div class="free-cta-actions">
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20dibantu%20mencari%20kos%20atau%20bertanya%20tentang%20akun%20penghuni."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Hubungi WhatsApp (0858-7144-4639)
+            </a>
+            <span class="free-cta-note">WhatsApp resmi KosinAja: 085871444639</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy"><strong>KosinAja</strong> · Layanan Pencarian Kos &amp; Dashboard Penghuni Gratis</p>
+      <nav class="footer-nav" aria-label="Navigasi bawah">
+        <a href="#beranda">Beranda</a>
+        <a href="#cari-kos">Detail Kamar</a>
+        <a href="#cara-sewa">Cara Sewa</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#mulai">Akses Gratis</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
