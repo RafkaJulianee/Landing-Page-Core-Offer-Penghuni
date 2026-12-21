@@ -1,27 +1,30 @@
 :root {
-  --bg-page: #F5F7F4;
-  --bg-sage: #E8EEE6;
+  --bg-page: #FFFFFF;
+  --bg-sage: #F1F5F9;
   --bg-white: #FFFFFF;
-  --bg-forest-dark: #19241F;
+  --bg-forest-dark: #0F172A;
 
-  --ink-primary: #19241F;
-  --ink-secondary: #44524B;
-  --ink-on-dark: #F5F7F4;
-  --ink-muted-dark: #C8D4CE;
+  --ink-primary: #0B1220;
+  --ink-secondary: #475569;
+  --ink-on-dark: #F8FAFC;
+  --ink-muted-dark: #CBD5E1;
 
-  --brand-forest: #1F4D3A;
-  --brand-forest-hover: #163A2B;
-  --accent-terracotta: #B54422;
-  --accent-terracotta-hover: #943417;
+  --brand-forest: #1D4ED8;
+  --brand-forest-hover: #2563EB;
+  --accent-terracotta: #0B1220;
+  --accent-terracotta-hover: #2563EB;
 
-  --border-soft: #CFD9CE;
-  --border-strong: #A6B6A7;
+  --accent-blue: #2563EB;
+  --accent-blue-soft: #EFF6FF;
 
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 14px;
+  --border-soft: #E2E8F0;
+  --border-strong: #CBD5E1;
 
-  --font-display: 'Fraunces', Georgia, serif;
+  --radius-sm: 6px;
+  --radius-md: 9999px;
+  --radius-lg: 20px;
+
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --container-max: 1120px;
 }
@@ -146,13 +149,15 @@ p {
   text-decoration: none;
   font-size: 0.9375rem;
   font-weight: 600;
-  padding: 0.5rem 0.25rem;
+  padding: 0.5rem 0.9rem;
   border-bottom: 2px solid transparent;
+  border-radius: var(--radius-md);
 }
 
 .primary-nav a:hover {
-  color: var(--brand-forest);
-  border-bottom-color: var(--brand-forest);
+  color: var(--accent-blue);
+  background-color: var(--accent-blue-soft);
+  border-bottom-color: transparent;
 }
 
 .header-actions {
@@ -294,6 +299,7 @@ p {
 /* HERO */
 .hero {
   padding-block: 2.75rem 3.5rem;
+  background: linear-gradient(180deg, #F8FAFC 0%, #EFF6FF 55%, #FFFFFF 100%);
 }
 
 .hero-grid {
@@ -351,11 +357,11 @@ p {
 
 .tenant-card {
   background-color: var(--bg-white);
-  border: 1.5px solid var(--border-strong);
-  border-top: 6px solid var(--brand-forest);
+  border: 1.5px solid var(--border-soft);
+  border-top: 6px solid var(--accent-blue);
   border-radius: var(--radius-lg);
   padding: 1.75rem;
-  box-shadow: 0 14px 30px rgba(25, 36, 31, 0.08);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
 }
 
 .tenant-card-head {
